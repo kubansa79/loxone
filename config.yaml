@@ -1,0 +1,95 @@
+project:
+  default_currency: PLN
+  default_margin: 0.20
+
+cables:
+  yky_3x2_5:
+    name: YKY 3x2,5 mm2
+    unit: m
+    price: 8.50
+  cat7:
+    name: U/FTP Cat 7
+    unit: m
+    price: 3.50
+  loxone_tree:
+    name: Loxone Tree (LiYY 4x0,5)
+    unit: m
+    price: 4.20
+  loxone_link:
+    name: Loxone Link (LiYY 4x0,5)
+    unit: m
+    price: 4.20
+  alarm:
+    name: Przewod alarmowy 6x0,5
+    unit: m
+    price: 3.80
+
+labor:
+  lighting_point: 180.00
+  socket_point: 120.00
+  dimmable_point: 240.00
+  led_point: 220.00
+  distribution_board_assembly: 1800.00
+  loxone_commissioning: 1200.00
+  integration: 900.00
+  camera_installation: 350.00
+  gate_control: 650.00
+
+hardware:
+  miniserver:
+    name: Loxone Miniserver
+    price: 3200.00
+  tree_extension:
+    name: Loxone Tree Extension
+    price: 1800.00
+  relay_extension:
+    name: Loxone Relay Extension
+    price: 1500.00
+  dimmer_extension:
+    name: Loxone Dimmer Extension
+    price: 2200.00
+  tree_presence_sensor:
+    name: Loxone Tree Presence Sensor
+    price: 780.00
+  air_presence_sensor:
+    name: Loxone Air Presence Sensor
+    price: 920.00
+  power_supply_24v:
+    name: Zasilacz 24 V DC 120 W
+    price: 420.00
+  circuit_breaker:
+    name: Wyłącznik nadprądowy 1P
+    price: 55.00
+  rcd:
+    name: Wyłącznik różnicowoprądowy 4P
+    price: 380.00
+  ups:
+    name: UPS dla automatyki
+    price: 1400.00
+  heating_interface:
+    name: Interfejs ogrzewania Modbus/Relay
+    price: 850.00
+  ventilation_interface:
+    name: Interfejs rekuperacji Modbus
+    price: 1100.00
+  air_conditioning_interface:
+    name: Interfejs klimatyzacji Modbus/KNX
+    price: 1250.00
+  pv_interface:
+    name: Interfejs falownika PV Modbus TCP
+    price: 950.00
+  alarm_panel:
+    name: Centrala alarmowa
+    price: 1800.00
+  camera:
+    name: Kamera IP PoE
+    price: 650.00
+  gate_relay:
+    name: Sterowanie bramą
+    price: 450.00
+  audio_server:
+    name: Loxone Audioserver
+    price: 4200.00
+  irrigation_extension:
+    name: Moduł nawodnienia 8 wyjść
+    price: 900.00
